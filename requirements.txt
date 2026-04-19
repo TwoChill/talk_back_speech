@@ -1,0 +1,4 @@
+gTTS
+pygame-ce
+PyQt5
+numpy
